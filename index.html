@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jorge Ramon Raffta Zazueta | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <img src="logo.svg" alt="JRZ Logo" style="height: 40px" />
+      <div class="header-controls">
+        <!-- Theme Toggle Button -->
+        <button
+          class="icon-btn"
+          onclick="toggleTheme()"
+          id="theme-btn"
+          title="Toggle Light/Dark Mode"
+          aria-label="Toggle theme"
+        >
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+
+        <!-- Language Toggle Button -->
+        <button
+          class="icon-btn lang-btn"
+          onclick="toggleLang()"
+          id="lang-btn"
+          title="Toggle English/Spanish"
+          aria-label="Toggle language"
+        >
+          <span id="lang-text">EN</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero-section">
+      <div class="hero-bg"></div>
+      <div class="hero-text">
+        <h1>Jorge Ramon Raffta Zazueta</h1>
+        <h2 id="title">Industrial Engineer | Process Optimization</h2>
+        <p id="desc">
+          Transforming operations through innovation and efficiency.
+        </p>
+
+        <button
+          id="contact-btn"
+          class="btn"
+          onclick="scrollToSection('contact')"
+        >
+          Contact
+        </button>
+        <button id="download-btn" class="btn" onclick="downloadCV()">
+          Download CV
+        </button>
+      </div>
+
+      <img src="profile.jpg" alt="Profile" />
+    </section>
+
+    <!-- ABOUT -->
+    <section class="hidden" id="about-section">
+      <h2 id="about-title" class="section-title">About Me</h2>
+      <div id="about-text" class="card">
+        Industrial Engineer with 5+ years in call centers. Expert in
+        optimization, efficiency, and customer satisfaction improvement.
+        Passionate about innovation and continuous improvement.
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section-with-bg hidden" id="experience-section">
+      <div class="section-bg"></div>
+      <h2 id="exp-title" class="section-title">Experience</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Teleperformance</h3>
+          <p id="exp1">Improved satisfaction by 70%</p>
+        </div>
+
+        <div class="card">
+          <h3>TASF</h3>
+          <p id="exp2">Reduced handling time by 20%</p>
+        </div>
+
+        <div class="card">
+          <h3>H&M</h3>
+          <p id="exp3">Improved satisfaction by 80%</p>
+        </div>
+
+        <div class="card">
+          <h3>Freelance</h3>
+          <p id="exp4">Reduced electricity cost by 30%</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="hidden" id="skills-section">
+      <h2 id="skills-title" class="section-title">Skills</h2>
+
+      <div class="card">
+        <p id="skill1">Process Improvement</p>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="95%"></div>
+        </div>
+
+        <p id="skill2">Leadership</p>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="85%"></div>
+        </div>
+
+        <p id="skill3">Excel</p>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="90%"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="hidden">
+      <h2 id="contact-title" class="section-title">Contact</h2>
+
+      <div class="card">
+        <p>📧 jorgraffzaz@gmail.com</p>
+        <p>📞 +52 642 122 9467</p>
+      </div>
+    </section>
+
+    <a class="whatsapp" href="https://wa.me/526421229467" target="_blank">💬</a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
